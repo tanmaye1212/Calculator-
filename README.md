@@ -32,7 +32,7 @@ Scientific-Calculator/
    cc filename.c
    ./a.out
    
-3. c++ code
+3. C++ code
    vi filename.cpp
    c++ filename.cpp
    ./a.out
