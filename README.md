@@ -8,7 +8,7 @@ A scientific calculator implemented in C, C++, and Python that performs basic ar
 - Exponentiation (power calculation)
 - Square root calculation
 - Trigonometric functions: sine (`sin`), cosine (`cos`), and tangent (`tan`)
-- Division-by-zero and invalid-operation handling
+- Division-by-zero and invalid-operation handling 
 - Menu-driven interface for repeated calculations
 
 ## Technologies Used
